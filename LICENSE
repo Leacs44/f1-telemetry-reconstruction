@@ -1,0 +1,31 @@
+Copyright © 2026 Léa Conchon-Sabri. All rights reserved.
+
+This repository and all of its contents (the "Software") are made publicly
+visible for viewing and evaluation purposes only (e.g. portfolio review by
+recruiters or peers).
+
+NO LICENSE IS GRANTED. No permission is given to any person to use, copy,
+modify, merge, publish, distribute, sublicense, sell, or create derivative
+works of the Software, in whole or in part, without the prior written
+permission of the copyright holder.
+
+In particular, and without limitation, you may NOT:
+  - run, deploy, or integrate the Software (or any part of it) in any project,
+    product, or service;
+  - use the Software, its code, weights, or outputs to train, fine-tune,
+    evaluate, or benchmark any machine-learning model or dataset;
+  - redistribute or republish the Software or modified versions of it.
+
+Viewing the source for personal, non-commercial evaluation is permitted.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM,
+OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+For licensing or usage requests, please contact the author through her GitHub
+profile.
+
+Third-party data and tools (e.g. FastF1, and any external datasets referenced)
+are NOT covered by this notice and remain subject to their own licenses.

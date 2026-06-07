@@ -1,0 +1,51 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# --- Data (large, not versioned) ---
+data/
+f1fast_cache/
+*.parquet
+
+# --- Model weights (large) ---
+*.pth
+# Exception: version the 2 reference models (Dutch-holdout + Monza-holdout)
+# so the repo is directly runnable / reproducible.
+!ia_f1_cpu_v5.pth
+!ia_f1_italian_holdout.pth
+# Keep the lightweight config sidecars:
+!*.meta.json
+
+# --- Training / eval logs (large) ---
+*.log
+
+# --- Drafts / personal captures / references ---
+exemple.jpg
+exemple 2.pdf
+avant/
+
+# --- Banner / LinkedIn visuals: kept local only, not in the repo ---
+docs/banner.png
+docs/banners/
+docs/assets/
+docs/monaco.geojson
+docs/*.md
+make_example2.py
+cutout.py
+export_assets.py
+
+# --- Individual per-lap viz frames (keep only the summary figures) ---
+viz/lap_*.png
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Claude Code ---
+.claude/
